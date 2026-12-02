@@ -1162,5 +1162,59 @@
    "https://radio.fun.cafe/radio/8800/radio.mp3": 128
   },
   "mirrorBitrates": []
+ },
+ {
+  "name": "FriendChatZone Radio",
+  "streamUrl": "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3",
+  "website": "https://radio.friendchatzone.com",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "urdu",
+  "country": "Pakistan",
+  "category": "pakistan",
+  "order": 64,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3": 128
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Radio Pakistan WS",
+  "streamUrl": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
+  "website": "https://www.radio.gov.pk",
+  "logo": "",
+  "bitrate": 96,
+  "codec": "MP3",
+  "language": "urdu",
+  "country": "Pakistan",
+  "category": "pakistan",
+  "order": 65,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12": 96
+  },
+  "mirrorBitrates": []
+ },
+ {
+  "name": "Highrise 24/7 Radio - PAKISTAN",
+  "streamUrl": "http://78.154.103.2:9326/stream",
+  "website": "",
+  "logo": "",
+  "bitrate": 128,
+  "codec": "MP3",
+  "language": "urdu",
+  "country": "Pakistan",
+  "category": "pakistan",
+  "order": 66,
+  "active": true,
+  "mirrors": [],
+  "urlBitrates": {
+   "http://78.154.103.2:9326/stream": 128
+  },
+  "mirrorBitrates": []
  }
 ]
