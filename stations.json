@@ -579,7 +579,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 27,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://whmsonic.radio.gov.pk:7022/stream": 128
