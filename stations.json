@@ -1,6 +1,9 @@
 [
  {
   "name": "Hum FM 106.2",
+  "displayName": "Hum FM 106.2",
+  "city": "Karachi",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://server.mediacast4u.stream/8002/stream",
   "website": "https://www.1062.fm/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/humfm.png",
@@ -19,6 +22,9 @@
  },
  {
   "name": "Radio One FM 91",
+  "displayName": "FM 91 Lahore",
+  "city": "Lahore",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://cc.vmakerhost.com/proxy/karachi?mp=/stream",
   "website": "https://fm91.com.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm91.png",
@@ -37,6 +43,9 @@
  },
  {
   "name": "City FM 89",
+  "displayName": "City FM 89",
+  "city": "Karachi",
+  "genre": "Music • Lifestyle",
   "streamUrl": "https://radio.cityfm89.com/stream",
   "website": "https://cityfm89.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/cityfm89.png",
@@ -55,6 +64,9 @@
  },
  {
   "name": "FM 100 Pakistan",
+  "displayName": "FM 100 Pakistan",
+  "city": "Islamabad",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:4900/;stream.mp3",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -73,6 +85,9 @@
  },
  {
   "name": "Radio Pakistan Islamabad",
+  "displayName": "Radio Pakistan Islamabad",
+  "city": "Islamabad",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:7003/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -91,6 +106,9 @@
  },
  {
   "name": "Mera FM 107.4",
+  "displayName": "Mera FM 107.4",
+  "city": "Lahore",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://samaakhi107-itelservices.radioca.st/stream",
   "website": "https://www.merafm.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/merafm.png",
@@ -109,6 +127,9 @@
  },
  {
   "name": "Hot FM 105",
+  "displayName": "Hot FM 105",
+  "city": "Karachi",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://172.93.237.106:8000/listen.mp3",
   "website": "http://www.hotfm.com.pk/home.php",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/hotfm.png",
@@ -127,6 +148,9 @@
  },
  {
   "name": "FM 101 Karachi",
+  "displayName": "FM 101 Karachi",
+  "city": "Karachi",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8048/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -145,6 +169,9 @@
  },
  {
   "name": "FM 93 Rawalpindi",
+  "displayName": "FM 93 Rawalpindi",
+  "city": "Rawalpindi",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8036/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -163,6 +190,9 @@
  },
  {
   "name": "Saut-ul-Quran FM 93.4",
+  "displayName": "Saut-ul-Quran FM 93.4",
+  "city": "Islamabad",
+  "genre": "Islamic • Quran",
   "streamUrl": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
   "website": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -181,6 +211,9 @@
  },
  {
   "name": "FM 100 Pakistan Islamabad",
+  "displayName": "FM 100 Islamabad",
+  "city": "Islamabad",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:4900/stream.mp3?ver=604498",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -204,6 +237,9 @@
  },
  {
   "name": "FM 100 Pakistan Karachi",
+  "displayName": "FM 100 Karachi",
+  "city": "Karachi",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:3024/stream.mp3?ver=349829",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -227,6 +263,9 @@
  },
  {
   "name": "FM 100 Pakistan Hyderabad",
+  "displayName": "FM 100 Hyderabad",
+  "city": "Hyderabad",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:3024/stream.mp3?ver=517748",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -245,6 +284,9 @@
  },
  {
   "name": "FM 100 Pakistan Gujrat",
+  "displayName": "FM 100 Gujrat",
+  "city": "Gujrat",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:4900/stream.mp3?ver=682776",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -263,6 +305,9 @@
  },
  {
   "name": "FM 100 Pakistan Jhelum",
+  "displayName": "FM 100 Jhelum",
+  "city": "Jhelum",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://162.244.80.118:4900/stream.mp3",
   "website": "http://fm100pakistan.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm100.png",
@@ -281,6 +326,9 @@
  },
  {
   "name": "Mera FM 107.4 Lahore",
+  "displayName": "Mera FM 107.4 Lahore",
+  "city": "Lahore",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://samaalhr107-itelservices.radioca.st/stream",
   "website": "https://www.merafm.com/radio-stations/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/merafm.png",
@@ -299,6 +347,9 @@
  },
  {
   "name": "Hot FM Karachi",
+  "displayName": "Hot FM Karachi",
+  "city": "Karachi",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://172.93.237.106:8000/",
   "website": "http://www.hotfm.com.pk/home.php",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/hotfm.png",
@@ -317,6 +368,9 @@
  },
  {
   "name": "Hot FM Nawabshah",
+  "displayName": "Hot FM Nawabshah",
+  "city": "Nawabshah",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://stream.zeno.fm/t961q1d0vp6vv/",
   "website": "http://zeno.fm/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/hotfm.png",
@@ -335,6 +389,9 @@
  },
  {
   "name": "Radio One FM 91 Gwadar",
+  "displayName": "FM 91 Gwadar",
+  "city": "Gwadar",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://cc.vmakerhost.com:8147/stream",
   "website": "https://fm91.com.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/fm91.png",
@@ -358,6 +415,9 @@
  },
  {
   "name": "FM 101 Islamabad",
+  "displayName": "FM 101 Islamabad",
+  "city": "Islamabad",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:7008/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -381,6 +441,9 @@
  },
  {
   "name": "FM 101 Peshawar",
+  "displayName": "FM 101 Peshawar",
+  "city": "Peshawar",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9",
   "website": "https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -399,6 +462,9 @@
  },
  {
   "name": "FM 101 Sargodha",
+  "displayName": "FM 101 Sargodha",
+  "city": "Sargodha",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8040/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -417,6 +483,9 @@
  },
  {
   "name": "FM 101 Larkana",
+  "displayName": "FM 101 Larkana",
+  "city": "Larkana",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8050/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -435,6 +504,9 @@
  },
  {
   "name": "FM 101 Khairpur",
+  "displayName": "FM 101 Khairpur",
+  "city": "Khairpur",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8054/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -453,6 +525,9 @@
  },
  {
   "name": "FM 101 Mithi",
+  "displayName": "FM 101 Mithi",
+  "city": "Mithi",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8052/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -471,6 +546,9 @@
  },
  {
   "name": "FM 93 Lahore",
+  "displayName": "FM 93 Lahore",
+  "city": "Lahore",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8088/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -489,6 +567,9 @@
  },
  {
   "name": "FM 93 Karachi",
+  "displayName": "FM 93 Karachi",
+  "city": "Karachi",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:7022/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -507,6 +588,9 @@
  },
  {
   "name": "FM 93 Multan",
+  "displayName": "FM 93 Multan",
+  "city": "Multan",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8032/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -525,6 +609,9 @@
  },
  {
   "name": "FM 93 Faisalabad",
+  "displayName": "FM 93 Faisalabad",
+  "city": "Faisalabad",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8022/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -543,6 +630,9 @@
  },
  {
   "name": "FM 93 Mianwali",
+  "displayName": "FM 93 Mianwali",
+  "city": "Mianwali",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8028/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -561,6 +651,9 @@
  },
  {
   "name": "FM 93 Chitral",
+  "displayName": "FM 93 Chitral",
+  "city": "Chitral",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8066/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -579,6 +672,9 @@
  },
  {
   "name": "Radio Pakistan Lahore",
+  "displayName": "Radio Pakistan Lahore",
+  "city": "Lahore",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
   "website": "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -597,6 +693,9 @@
  },
  {
   "name": "Radio Pakistan Lahore News and Current Affairs AM 1332 kHz",
+  "displayName": "Radio Pakistan Lahore AM 1332",
+  "city": "Lahore",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -615,6 +714,9 @@
  },
  {
   "name": "Radio Pakistan World Service",
+  "displayName": "Radio Pakistan World Service",
+  "city": "Islamabad",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:7005/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -633,6 +735,9 @@
  },
  {
   "name": "Radio Pakistan Multan",
+  "displayName": "Radio Pakistan Multan",
+  "city": "Multan",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
   "website": "https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -651,6 +756,9 @@
  },
  {
   "name": "Radio Pakistan Multan MW",
+  "displayName": "Radio Pakistan Multan MW",
+  "city": "Multan",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8034/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -669,6 +777,9 @@
  },
  {
   "name": "Radio Pakistan Hyderabad MW 1008 kHz",
+  "displayName": "Radio Pakistan Hyderabad MW",
+  "city": "Hyderabad",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8042/stream",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -687,6 +798,9 @@
  },
  {
   "name": "Radio Pakistan Peshawar MW",
+  "displayName": "Radio Pakistan Peshawar MW",
+  "city": "Peshawar",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8072/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -705,6 +819,9 @@
  },
  {
   "name": "Radio Pakistan Quetta MW",
+  "displayName": "Radio Pakistan Quetta MW",
+  "city": "Quetta",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8060/relay",
   "website": "https://radio.gov.pk/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -723,6 +840,9 @@
  },
  {
   "name": "Radio Pakistan Bahawalpur MW",
+  "displayName": "Radio Pakistan Bahawalpur MW",
+  "city": "Bahawalpur",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4",
   "website": "https://www.radio.gov.pk/live-streaming",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -741,6 +861,9 @@
  },
  {
   "name": "MP3Quran Radio",
+  "displayName": "MP3Quran Radio",
+  "city": "Online",
+  "genre": "Islamic • Quran",
   "streamUrl": "http://live.mp3quran.net:9752/",
   "website": "",
   "logo": "",
@@ -759,6 +882,9 @@
  },
  {
   "name": "Love Islam Radio",
+  "displayName": "Love Islam Radio",
+  "city": "Online",
+  "genre": "Islamic • Talk",
   "streamUrl": "https://stream-52.zeno.fm/f9h69cgbu68uv",
   "website": "https://stream-52.zeno.fm/",
   "logo": "",
@@ -777,6 +903,9 @@
  },
  {
   "name": "Sindh FM",
+  "displayName": "Sindh FM",
+  "city": "Online",
+  "genre": "Music • Sindhi",
   "streamUrl": "http://167.114.131.90:2758/",
   "website": "http://167.114.131.90:2758/",
   "logo": "",
@@ -795,6 +924,9 @@
  },
  {
   "name": "Radio Mirpur",
+  "displayName": "Radio Mirpur",
+  "city": "Mirpur",
+  "genre": "Talk • Community",
   "streamUrl": "https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9",
   "website": "https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -813,6 +945,9 @@
  },
  {
   "name": "AK Radio Trarkhal",
+  "displayName": "AK Radio Trarkhal",
+  "city": "Trarkhal",
+  "genre": "Talk • Community",
   "streamUrl": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
   "website": "https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pbc.png",
@@ -831,6 +966,9 @@
  },
  {
   "name": "All4Masti",
+  "displayName": "All4Masti",
+  "city": "Online",
+  "genre": "Music • Bollywood",
   "streamUrl": "http://stream.zeno.fm/bahhkuge5zhvv",
   "website": "https://all4masti.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/all4masti.png",
@@ -854,6 +992,9 @@
  },
  {
   "name": "Universal Health Radio (اردو)",
+  "displayName": "Universal Health Radio",
+  "city": "Online",
+  "genre": "Health • Talk",
   "streamUrl": "https://radio.universalhealthradio.org/uhr-ur.mp3",
   "website": "https://universalhealthradio.org/",
   "logo": "",
@@ -872,6 +1013,9 @@
  },
  {
   "name": "Suno FM",
+  "displayName": "Suno FM",
+  "city": "Online",
+  "genre": "Music • Bollywood",
   "streamUrl": "http://51.255.235.165:5476/",
   "website": "https://suno1024.com/",
   "logo": "",
@@ -890,6 +1034,9 @@
  },
  {
   "name": "Radio Pakistan Toronto",
+  "displayName": "Radio Pakistan Toronto",
+  "city": "Toronto",
+  "genre": "News • Current Affairs",
   "streamUrl": "https://s3.radio.co/s3b10a57ef/listen",
   "website": "https://www.radiopakistanfm.com/",
   "logo": "",
@@ -908,6 +1055,9 @@
  },
  {
   "name": "Radio Pak Filmi",
+  "displayName": "Radio Pak Filmi",
+  "city": "Online",
+  "genre": "Music • Filmi Classics",
   "streamUrl": "http://s17.ssl-stream.com:8214/stream",
   "website": "http://pakfilmi.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/pakfilmi.png",
@@ -931,6 +1081,9 @@
  },
  {
   "name": "Lyca Radio 1458",
+  "displayName": "Lyca Radio 1458",
+  "city": "London",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://ads-direct.sharp-stream.com/1458.mp3",
   "website": "https://www.lycaradio.com/",
   "logo": "",
@@ -949,6 +1102,9 @@
  },
  {
   "name": "Sangeet Radio Houston",
+  "displayName": "Sangeet Radio Houston",
+  "city": "Houston",
+  "genre": "Music • Desi",
   "streamUrl": "https://ice8.securenetsystems.net/SGTRADIO",
   "website": "https://sangeetradio.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/sangeet.png",
@@ -967,6 +1123,9 @@
  },
  {
   "name": "Radio Punjabi USA",
+  "displayName": "Radio Punjabi USA",
+  "city": "USA",
+  "genre": "Music • Punjabi",
   "streamUrl": "http://198.178.123.5:7016/;stream.mp3",
   "website": "http://punjabiradiousa.com/",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/punjabi.png",
@@ -985,6 +1144,9 @@
  },
  {
   "name": "Samaa FM 107.4 Islamabad",
+  "displayName": "Samaa FM Islamabad",
+  "city": "Islamabad",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://samaaisb107-itelservices.radioca.st/stream",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/samaa-islamabad.png",
@@ -1003,6 +1165,9 @@
  },
  {
   "name": "Samaa FM 107.4 Sialkot",
+  "displayName": "Samaa FM Sialkot",
+  "city": "Sialkot",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://samaastt107-itelservices.radioca.st/stream",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/samaa-sialkot.png",
@@ -1021,6 +1186,9 @@
  },
  {
   "name": "Samaa FM 107.4 Bahawalpur",
+  "displayName": "Samaa FM Bahawalpur",
+  "city": "Bahawalpur",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://samaabwp107-itelservices.radioca.st/stream",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/samaa-bahawalpur.png",
@@ -1039,6 +1207,9 @@
  },
  {
   "name": "JEAY FM 88 Sukkur",
+  "displayName": "Jeay FM 88 Sukkur",
+  "city": "Sukkur",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://108.163.245.230:9152/;stream.mp3",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/jeayfm88.png",
@@ -1057,6 +1228,9 @@
  },
  {
   "name": "Hot FM 105 Hyderabad",
+  "displayName": "Hot FM 105 Hyderabad",
+  "city": "Hyderabad",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://172.93.237.106:8030/;",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/hotfm-hyderabad.png",
@@ -1075,6 +1249,9 @@
  },
  {
   "name": "Apna Karachi FM 107",
+  "displayName": "Apna Karachi FM 107",
+  "city": "Karachi",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://72.255.62.220:7070/live107",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/apnakarachi.png",
@@ -1093,6 +1270,9 @@
  },
  {
   "name": "Kompis FM",
+  "displayName": "Kompis FM",
+  "city": "Online",
+  "genre": "Music • Entertainment",
   "streamUrl": "http://eu2.fastcast4u.com:4196/stream",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/kompisfm.png",
@@ -1111,6 +1291,9 @@
  },
  {
   "name": "Asian Sound Radio",
+  "displayName": "Asian Sound Radio",
+  "city": "Manchester",
+  "genre": "Music • Asian Hits",
   "streamUrl": "https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3",
   "website": "",
   "logo": "https://raw.githubusercontent.com/nabeelappsavvy/pakistan-radio-stations/main/logos/asiansound.jpg",
@@ -1129,6 +1312,9 @@
  },
  {
   "name": "Dreammedia Radio",
+  "displayName": "Dreammedia Radio",
+  "city": "Online",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://streaming.radio.co/s10390b639/listen",
   "website": "",
   "logo": "",
@@ -1147,6 +1333,9 @@
  },
  {
   "name": "FunCafe",
+  "displayName": "FunCafe",
+  "city": "Online",
+  "genre": "Music • Entertainment",
   "streamUrl": "https://radio.fun.cafe/radio/8800/radio.mp3",
   "website": "",
   "logo": "",
@@ -1160,60 +1349,6 @@
   "mirrors": [],
   "urlBitrates": {
    "https://radio.fun.cafe/radio/8800/radio.mp3": 128
-  },
-  "mirrorBitrates": []
- },
- {
-  "name": "FriendChatZone Radio",
-  "streamUrl": "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3",
-  "website": "https://radio.friendchatzone.com",
-  "logo": "",
-  "bitrate": 128,
-  "codec": "MP3",
-  "language": "urdu",
-  "country": "Pakistan",
-  "category": "pakistan",
-  "order": 64,
-  "active": true,
-  "mirrors": [],
-  "urlBitrates": {
-   "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3": 128
-  },
-  "mirrorBitrates": []
- },
- {
-  "name": "Radio Pakistan WS",
-  "streamUrl": "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12",
-  "website": "https://www.radio.gov.pk",
-  "logo": "",
-  "bitrate": 96,
-  "codec": "MP3",
-  "language": "urdu",
-  "country": "Pakistan",
-  "category": "pakistan",
-  "order": 65,
-  "active": true,
-  "mirrors": [],
-  "urlBitrates": {
-   "https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12": 96
-  },
-  "mirrorBitrates": []
- },
- {
-  "name": "Highrise 24/7 Radio - PAKISTAN",
-  "streamUrl": "http://78.154.103.2:9326/stream",
-  "website": "",
-  "logo": "",
-  "bitrate": 128,
-  "codec": "MP3",
-  "language": "urdu",
-  "country": "Pakistan",
-  "category": "pakistan",
-  "order": 66,
-  "active": true,
-  "mirrors": [],
-  "urlBitrates": {
-   "http://78.154.103.2:9326/stream": 128
   },
   "mirrorBitrates": []
  }
