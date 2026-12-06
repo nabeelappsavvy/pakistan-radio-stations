@@ -380,7 +380,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 18,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://stream.zeno.fm/t961q1d0vp6vv/": 32
@@ -579,7 +579,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 27,
-  "active": false,
+  "active": true,
   "mirrors": [],
   "urlBitrates": {
    "https://whmsonic.radio.gov.pk:7022/stream": 128
@@ -915,7 +915,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 43,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "http://167.114.131.90:2758/": 32
@@ -1198,7 +1198,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 56,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://samaabwp107-itelservices.radioca.st/stream": 64
