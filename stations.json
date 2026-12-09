@@ -34,7 +34,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 2,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://cc.vmakerhost.com/proxy/karachi?mp=/stream": 128
@@ -401,7 +401,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 19,
-  "active": true,
+  "active": false,
   "mirrors": [
    "http://172.93.237.106:8147/;"
   ],
