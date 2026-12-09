@@ -380,7 +380,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 18,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://stream.zeno.fm/t961q1d0vp6vv/": 32
@@ -852,7 +852,7 @@
   "country": "Pakistan",
   "category": "pakistan",
   "order": 40,
-  "active": true,
+  "active": false,
   "mirrors": [],
   "urlBitrates": {
    "https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4": 128
